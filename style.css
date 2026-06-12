@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.game-container {
+  text-align: center;
+  padding: 16px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #00d2ff;
+}
+
+.score-board {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  padding: 0 8px;
+}
+
+.score-board strong {
+  color: #f5a623;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  touch-action: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.controls button {
+  padding: 8px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #0f3460;
+  color: #eee;
+  transition: background 0.2s;
+}
+
+.controls button:hover {
+  background: #1a5276;
+}
+
+.controls button:active {
+  background: #2c7a9e;
+}
+
+.mobile-controls {
+  display: none;
+  grid-template-columns: 1fr;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.mobile-controls .middle-row {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.dir-btn {
+  width: 64px;
+  height: 64px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #0f3460;
+  color: #eee;
+  touch-action: manipulation;
+}
+
+.dir-btn:active {
+  background: #1a5276;
+}
+
+@media (pointer: coarse) {
+  .mobile-controls {
+    display: grid;
+  }
+}
